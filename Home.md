@@ -38,11 +38,13 @@ NONREQ4: Die App muss einfach zu bedienen und zu verstehen sein
 
 ## Constraints:
 
-1.      Nur positive integer bei Eingabe von Zahlen wie Datum, Anzahl an Personen, Anzahl an Tischen
+1.      Abgabedatum des Projekts ist der 13.06
 
-2.      Beschränkung bei der Angabe vom Datum (bei einer Reservierung darf das Datum nicht in der Vergangenheit sein)
+2.      Das Programm muss in C oder C++ geschrieben werden
 
-3.      Bei der Anlegung eines Tisches(mit Angabe von Zeit), darf der Tisch nicht schon besetzt sein(zur spezifischen Zeit)
+3.      Das Programm muss auf einem Linux-System wie dem im Moodle mitgegebenen "Bullseye" Image lauffähig sein.
+
+4.      Das Programm muss ein funktionierendes CLI Interface haben.
 
 ## USER STORIES + ACC. CRITERIA
 
