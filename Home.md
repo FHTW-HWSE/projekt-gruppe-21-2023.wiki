@@ -1,24 +1,24 @@
 ## Funktionale Requirements:
 
-### Als User möchte ich durch Eingaben von Koordinaten die Größe des Restaurants ändern, die entstandenen Daten sollen gespeichert und auf ausgegeben werden.
+##### Als User möchte ich durch Eingaben von Koordinaten die Größe des Restaurants ändern, die entstandenen Daten sollen gespeichert und auf ausgegeben werden.
 
 REQ1: Funktion = Eingabe von Koordinaten | Verhalten = Das System soll dem User erlauben, durch Eingabe von Koordinaten die Größe des Restaurants zu ändern und die folgenden Daten zu speichern  und auszugeben.
 
  
 
-### Als User möchte ich Tische mit den bezüglichen Parametern hinzufügen und entfernen, die entstandenen Daten sollen gespeichert und ausgegeben werden.
+##### Als User möchte ich Tische mit den bezüglichen Parametern hinzufügen und entfernen, die entstandenen Daten sollen gespeichert und ausgegeben werden.
 
 REQ2: Funktion = Hinzufügen und entfernen von Tischen | Verhalten = Das System soll dem User ermöglichen, Tische durch Angabe von Parametern hinzuzufügen und zu entfernen.
 
  
 
-### Als User möchte ich die Möglichkeit haben, eine Tisch mit dem Parameter Zeit und Kontaktperson zu buchen, damit Tische belegt sind und Contact-Tracing möglich ist.
+##### Als User möchte ich die Möglichkeit haben, eine Tisch mit dem Parameter Zeit und Kontaktperson zu buchen, damit Tische belegt sind und Contact-Tracing möglich ist.
 
 REQ3: Funktion = Tische buchen | Verhalten = Das System erlaubt dem User durch Angabe von Zeit und Name einen Tische zu buchen.
 
  
 
-### Als User möchte ich die Möglichkeit haben, einzelne Daten einer Kontaktperson oder den Stand einer Reservierung zu ändern.
+##### Als User möchte ich die Möglichkeit haben, einzelne Daten einer Kontaktperson oder den Stand einer Reservierung zu ändern.
 
 REQ4: Funktion = Daten ändern/aktualisieren | Verhalten = Das System soll dem User ermöglichen, durch Änderung von einzelnen Parametern, Daten einer Kontaktperson oder den Reservierungsstatus zu ändern/aktualisieren.
 
@@ -44,9 +44,9 @@ NONREQ4: Die App muss einfach zu bedienen und zu verstehen sein
 
 3.      Bei der Anlegung eines Tisches(mit Angabe von Zeit), darf der Tisch nicht schon besetzt sein(zur spezifischen Zeit)
 
-# USER STORIES + ACC. CRITERIA
+## USER STORIES + ACC. CRITERIA
 
-## 1. Als User möchte ich über eine Benutzeroberfläche die Möglichkeit haben, die Größe des Restaurants mit Koordinaten zu ändern (neu anlegen wäre ändern von 0/0 auf x/y), damit ein Grundriss des Restaurants entsteht, die entstandenen Daten sollen gespeichert und auf der Benutzeroberfläche ausgegeben werden.
+#### 1. Als User möchte ich über eine Benutzeroberfläche die Möglichkeit haben, die Größe des Restaurants mit Koordinaten zu ändern (neu anlegen wäre ändern von 0/0 auf x/y), damit ein Grundriss des Restaurants entsteht, die entstandenen Daten sollen gespeichert und auf der Benutzeroberfläche ausgegeben werden.
 
  
 
@@ -75,7 +75,7 @@ When:   Die Parameter positive Integer sind aber im Programm ist ein Problem bei
 
  
 
-### 2.Als User möchte ich über eine Benutzeroberfläche die Möglichkeit haben, Tische mit den Parametern <Größe> und <Koordinaten> hinzuzufügen und zu entfernen, damit ein Plan des Restaurants entsteht, die entstandenen Daten sollen gespeichert und auf der Benutzeroberfläche ausgegeben werden.
+#### 2.Als User möchte ich über eine Benutzeroberfläche die Möglichkeit haben, Tische mit den Parametern <Größe> und <Koordinaten> hinzuzufügen und zu entfernen, damit ein Plan des Restaurants entsteht, die entstandenen Daten sollen gespeichert und auf der Benutzeroberfläche ausgegeben werden.
 
  
 
@@ -103,7 +103,7 @@ Then: Ein Tisch wird nicht im Grundriss eingetragen und eine entsprechende Error
 
  
 
-### 4. Als User möchte ich über eine Benutzeroberfläche die Möglichkeit haben einen Tisch mit dem Parameter Zeit und Kontaktperson (Name und Telefonnummer) zu buchen, damit Tische belegt sind und Contact-Tracing möglich ist. Die entstandenen Daten sollen gespeichert und auf der Benutzeroberfläche ausgegeben werden. Optional lässt sich ein Zeitraum bei der Reservierung angeben, Default ist 1 Stunde.
+#### 4. Als User möchte ich über eine Benutzeroberfläche die Möglichkeit haben einen Tisch mit dem Parameter Zeit und Kontaktperson (Name und Telefonnummer) zu buchen, damit Tische belegt sind und Contact-Tracing möglich ist. Die entstandenen Daten sollen gespeichert und auf der Benutzeroberfläche ausgegeben werden. Optional lässt sich ein Zeitraum bei der Reservierung angeben, Default ist 1 Stunde.
 
  
 
@@ -157,7 +157,7 @@ Then: Ein Tisch wird nicht im Grundriss eingetragen und eine entsprechende Error
 
  
 
-### 5. Als User möchte ich über eine Benutzeroberfläche die Möglichkeit haben, einzelne Parameter der Kontaktpersonen oder aktuellen Reservierungen zu ändern, damit bei Änderungen der Reservierungen diese erfasst werden können, die entstandenen Daten sollen gespeichert und auf der Benutzeroberfläche ausgegeben werden.
+#### 5. Als User möchte ich über eine Benutzeroberfläche die Möglichkeit haben, einzelne Parameter der Kontaktpersonen oder aktuellen Reservierungen zu ändern, damit bei Änderungen der Reservierungen diese erfasst werden können, die entstandenen Daten sollen gespeichert und auf der Benutzeroberfläche ausgegeben werden.
 
 
 
@@ -178,7 +178,7 @@ Then: Ein Tisch wird nicht im Grundriss eingetragen und eine entsprechende Error
 
  
 
-### 6. Als User möchte ich über eine Benutzeroberfläche die Möglichkeit haben die Daten der rundherum belegten Tische auszugeben unter Angabe eines Tisches eines Abstandes, und eines Zeitraums (von yyyy:mm:dd:hh:mm bis yyyy:mm:dd:hh:mm), damit ein Kontakt-Tracing durchgeführt wird.
+#### 6. Als User möchte ich über eine Benutzeroberfläche die Möglichkeit haben die Daten der rundherum belegten Tische auszugeben unter Angabe eines Tisches eines Abstandes, und eines Zeitraums (von yyyy:mm:dd:hh:mm bis yyyy:mm:dd:hh:mm), damit ein Kontakt-Tracing durchgeführt wird.
 
  
 
