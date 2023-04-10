@@ -1,24 +1,24 @@
 ## Funktionale Requirements:
 
-##### Als User möchte ich durch Eingaben von Koordinaten die Größe des Restaurants ändern, die entstandenen Daten sollen gespeichert und auf ausgegeben werden.
+### Als User möchte ich durch Eingaben von Koordinaten die Größe des Restaurants ändern, die entstandenen Daten sollen gespeichert und auf ausgegeben werden.
 
 REQ1: Funktion = Eingabe von Koordinaten | Verhalten = Das System soll dem User erlauben, durch Eingabe von Koordinaten die Größe des Restaurants zu ändern und die folgenden Daten zu speichern  und auszugeben.
 
  
 
-##### Als User möchte ich Tische mit den bezüglichen Parametern hinzufügen und entfernen, die entstandenen Daten sollen gespeichert und ausgegeben werden.
+### Als User möchte ich Tische mit den bezüglichen Parametern hinzufügen und entfernen, die entstandenen Daten sollen gespeichert und ausgegeben werden.
 
 REQ2: Funktion = Hinzufügen und entfernen von Tischen | Verhalten = Das System soll dem User ermöglichen, Tische durch Angabe von Parametern hinzuzufügen und zu entfernen.
 
  
 
-##### Als User möchte ich die Möglichkeit haben, eine Tisch mit dem Parameter Zeit und Kontaktperson zu buchen, damit Tische belegt sind und Contact-Tracing möglich ist.
+### Als User möchte ich die Möglichkeit haben, eine Tisch mit dem Parameter Zeit und Kontaktperson zu buchen, damit Tische belegt sind und Contact-Tracing möglich ist.
 
 REQ3: Funktion = Tische buchen | Verhalten = Das System erlaubt dem User durch Angabe von Zeit und Name einen Tische zu buchen.
 
  
 
-##### Als User möchte ich die Möglichkeit haben, einzelne Daten einer Kontaktperson oder den Stand einer Reservierung zu ändern.
+### Als User möchte ich die Möglichkeit haben, einzelne Daten einer Kontaktperson oder den Stand einer Reservierung zu ändern.
 
 REQ4: Funktion = Daten ändern/aktualisieren | Verhalten = Das System soll dem User ermöglichen, durch Änderung von einzelnen Parametern, Daten einer Kontaktperson oder den Reservierungsstatus zu ändern/aktualisieren.
 
