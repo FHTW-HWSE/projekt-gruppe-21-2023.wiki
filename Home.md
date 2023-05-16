@@ -137,7 +137,7 @@ Then: Ein Tisch wird nicht im Grundriss eingetragen und eine entsprechende Error
 
                Given:   Ein User bucht einen Tisch
 
-               When: Der Name der Kontaktperson beinhaltet Nummern oder ist zu lange
+               When: Der Name der Kontaktperson Sonderzeichen enthält,welches nicht  ein ".","-"," ", oder ein ß beinhaltet
 
                Then:     Eine entsprechende Error-Meldung wird ausgegeben
 
